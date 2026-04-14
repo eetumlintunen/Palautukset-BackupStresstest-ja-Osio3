@@ -1,0 +1,41 @@
+eetum@GIANT-OF-MIDNIGHT MINGW64 ~/code/Osa3-Tehts
+$ docker build -t python-kontti-demo .
+[+] Building 18.6s (10/10) FINISHED                                                                                                                        docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                                                       0.1s
+ => => transferring dockerfile: 194B                                                                                                                                       0.0s 
+ => [internal] load metadata for docker.io/library/python:3.10-slim                                                                                                        4.2s 
+ => [internal] load .dockerignore                                                                                                                                          0.1s
+ => => transferring context: 2B                                                                                                                                            0.0s 
+ => [1/5] FROM docker.io/library/python:3.10-slim@sha256:4ba18b066cee17f2696cf9a2ba564d7d5eb05a91d6a949326780aa7c6912160d                                                  8.5s 
+ => => resolve docker.io/library/python:3.10-slim@sha256:4ba18b066cee17f2696cf9a2ba564d7d5eb05a91d6a949326780aa7c6912160d                                                  0.1s 
+ => => sha256:4ba18b066cee17f2696cf9a2ba564d7d5eb05a91d6a949326780aa7c6912160d 10.37kB / 10.37kB                                                                           0.0s 
+ => => sha256:0215924cfda50aecc438492baead6f6a9c58a0527e887f3f3169b1d534496194 1.75kB / 1.75kB                                                                             0.0s 
+ => => sha256:f2d628de8a5f7d3bb532190229dbb7962d5b22e4e187431a2a16ea555bb9327a 5.47kB / 5.47kB                                                                             0.0s
+ => => sha256:ec781dee3f4719c2ca0dd9e73cb1d4ed834ed1a406495eb6e44b6dfaad5d1f8f 29.78MB / 29.78MB                                                                           6.0s
+ => => sha256:a5848b3a066c9db82bc2192f7029bbcc59e13746228bae45b474229268e41df9 1.29MB / 1.29MB                                                                             1.2s
+ => => sha256:c3d226db475fff7ac963a4521fdc0010f21b1ddecd1b1065115abb759bd98494 13.82MB / 13.82MB                                                                           4.5s
+ => => sha256:50bb60521db67678c9b06b48d1a602885946c0d5925e1d46ddd465e5299953be 249B / 249B                                                                                 1.7s
+ => => extracting sha256:ec781dee3f4719c2ca0dd9e73cb1d4ed834ed1a406495eb6e44b6dfaad5d1f8f                                                                                  0.9s
+ => => extracting sha256:a5848b3a066c9db82bc2192f7029bbcc59e13746228bae45b474229268e41df9                                                                                  0.1s
+ => => extracting sha256:c3d226db475fff7ac963a4521fdc0010f21b1ddecd1b1065115abb759bd98494                                                                                  0.7s 
+ => => extracting sha256:50bb60521db67678c9b06b48d1a602885946c0d5925e1d46ddd465e5299953be                                                                                  0.0s 
+ => [internal] load build context                                                                                                                                          0.1s 
+ => => transferring context: 481B                                                                                                                                          0.0s 
+ => [2/5] WORKDIR /app                                                                                                                                                     1.0s 
+ => [3/5] COPY requirements.txt .                                                                                                                                          0.1s 
+ => [4/5] RUN pip install -r requirements.txt                                                                                                                              3.7s 
+ => [5/5] COPY . .                                                                                                                                                         0.2s 
+ => exporting to image                                                                                                                                                     0.4s 
+ => => exporting layers                                                                                                                                                    0.3s 
+ => => writing image sha256:14413679ea107b6baf64a6cde4d429d02206494648df070b48800a81217f7731                                                                               0.0s 
+ => => naming to docker.io/library/python-kontti-demo                                                                                                                      0.1s 
+
+What's next:
+    View a summary of image vulnerabilities and recommendations → docker scout quickview 
+
+eetum@GIANT-OF-MIDNIGHT MINGW64 ~/code/Osa3-Tehts
+$ docker run -d -p 5000:5000 --name kontti-python python-kontti-demo
+6bd8aabc353f3887df1ccda3ae0a59a7df44724570e4007f6ef744f1b84704cc
+
+eetum@GIANT-OF-MIDNIGHT MINGW64 ~/code/Osa3-Tehts
+$
